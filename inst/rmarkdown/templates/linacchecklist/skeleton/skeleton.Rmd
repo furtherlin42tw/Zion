@@ -1,0 +1,35 @@
+---
+title: "Template Title"
+author: "Your Name"
+date: "The Date"
+  pdf_document:
+    number_sections: true
+    pandoc_args: ["--top-level-division=chapter", "--shift-heading-level-by=-1"]
+    toc_depth: 2
+    latex_engine: "xelatex"
+  word_document: default
+header-includes:
+  - \usepackage{xeCJK}
+  - \setCJKmainfont[Path=./fonts/, Extension=.ttf,  BoldFont = NotoSerifTC-Bold,  ItalicFont = NotoSerifTC-Light]{NotoSerifTC-Regular}
+  - \newCJKfontfamily\mykai[Path=./fonts/, Extension=.ttf]{kaiu}
+  - \newCJKfontfamily\NotoSerifTCexlight[Path=./fonts/, Extension=.ttf]{NotoSerifTC-ExtraLight}
+  - \setmainfont{NotoSansTC-Regular}[Path=./fonts/, Extension=.ttf, UprightFont=NotoSansTC-Regular, BoldFont=NotoSansTC-Bold]
+  - \setCJKmonofont{NotoSansMonoCJKtc-Regular}[Path=./fonts/, Extension=.otf]
+  - \DeclareMicrotypeAlias{NotoSansTC-Regular}{TU-basic}
+documentclass: report
+papersize: a4
+linestretch: 1.5
+fontsize: 12pt
+links-as-notes: true
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+|   ![](images/Chinanbiotech/錫安LOGO.jpg)  | **Document Title** | Operation Log November, 2025 |
+|---------------------------------|--------------------|------------------------------|
+
+| Reviewed by | Approved by |
+|-------------|-------------|
+|             |             |
