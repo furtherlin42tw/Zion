@@ -11,6 +11,7 @@ output:
   word_document: default
 header-includes:
   - \usepackage{xeCJK}
+  - \usepackage{microtype}
   - \setCJKmainfont[Path=./fonts/, Extension=.ttf,  BoldFont = NotoSerifTC-Bold,  ItalicFont = NotoSerifTC-Light]{NotoSerifTC-Regular}
   - \newCJKfontfamily\mykai[Path=./fonts/, Extension=.ttf]{kaiu}
   - \newCJKfontfamily\NotoSerifTCexlight[Path=./fonts/, Extension=.ttf]{NotoSerifTC-ExtraLight}
