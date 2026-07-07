@@ -8,16 +8,9 @@ output:
     pandoc_args: ["--top-level-division=chapter", "--shift-heading-level-by=-1"]
     toc_depth: 2
     latex_engine: "xelatex"
+    includes:
+      in_header: head.tex
   word_document: default
-header-includes:
-  - \usepackage{xeCJK}
-  - \usepackage{microtype}
-  - \setCJKmainfont[Path=./fonts/, Extension=.ttf,  BoldFont = NotoSerifTC-Bold,  ItalicFont = NotoSerifTC-Light]{NotoSerifTC-Regular}
-  - \newCJKfontfamily\mykai[Path=./fonts/, Extension=.ttf]{kaiu}
-  - \newCJKfontfamily\NotoSerifTCexlight[Path=./fonts/, Extension=.ttf]{NotoSerifTC-ExtraLight}
-  - \setmainfont{NotoSansTC-Regular}[Path=./fonts/, Extension=.ttf, UprightFont=NotoSansTC-Regular, BoldFont=NotoSansTC-Bold]
-  - \setCJKmonofont{NotoSansMonoCJKtc-Regular}[Path=./fonts/, Extension=.otf]
-  - \DeclareMicrotypeAlias{NotoSansTC-Regular}{TU-basic}
 documentclass: report
 papersize: a4
 linestretch: 1.5
